@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: 03ee893b7a079aa489d4ee9a9dade4eb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6401524434641259750
+    second: level_card_4_0
+  - first:
+      213: -8960391641916185557
+    second: level_card_4_1
+  - first:
+      213: 8280484284136588774
+    second: level_card_4_2
+  - first:
+      213: 2481191350325745740
+    second: level_card_4_3
+  - first:
+      213: -5480212246740847618
+    second: level_card_4_4
+  - first:
+      213: -3887718778746119496
+    second: level_card_4_5
+  - first:
+      213: 6422112427651925753
+    second: level_card_4_6
+  - first:
+      213: -7170542983575370656
+    second: level_card_4_7
+  - first:
+      213: 2264365186710669159
+    second: level_card_4_8
+  - first:
+      213: 7587444163494805950
+    second: level_card_4_9
+  - first:
+      213: 6413813056638188904
+    second: level_card_4_10
+  - first:
+      213: -2106243359041808214
+    second: level_card_4_11
+  - first:
+      213: 7368306390263330310
+    second: level_card_4_12
+  - first:
+      213: 8256235032977125989
+    second: level_card_4_13
+  - first:
+      213: 8677742596263146737
+    second: level_card_4_14
+  - first:
+      213: -479227487573592957
+    second: level_card_4_15
+  - first:
+      213: -8049090826079407804
+    second: level_card_4_16
+  - first:
+      213: -2580452286376563826
+    second: level_card_4_17
+  - first:
+      213: 7699961998153244384
+    second: level_card_4_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: level_card_4_0
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 132
+        width: 35
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13793481773927a0800000000000000
+      internalID: -6401524434641259750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level_card_4_1
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 132
+        width: 18
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b24e43f964b46a380800000000000000
+      internalID: -8960391641916185557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level_card_4_2
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 132
+        width: 89
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e58a24a5903ae270800000000000000
+      internalID: 8280484284136588774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level_card_4_3
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 132
+        width: 36
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4810ff1366fe6220800000000000000
+      internalID: 2481191350325745740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level_card_4_4
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 132
+        width: 36
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef3344b3fff52f3b0800000000000000
+      internalID: -5480212246740847618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level_card_4_5
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 132
+        width: 36
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bad8366e5c0c0ac0800000000000000
+      internalID: -3887718778746119496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level_card_4_6
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 132
+        width: 82
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f680d52a3def1950800000000000000
+      internalID: 6422112427651925753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level_card_4_7
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 132
+        width: 36
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0640259c52d1d7c90800000000000000
+      internalID: -7170542983575370656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level_card_4_8
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 99
+        width: 523
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76786a3e324ac6f10800000000000000
+      internalID: 2264365186710669159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level_card_4_9
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 68
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb1083644440c4960800000000000000
+      internalID: 7587444163494805950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level_card_4_10
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 68
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d7ea04ef0720950800000000000000
+      internalID: 6413813056638188904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level_card_4_11
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 68
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa899c503de15c2e0800000000000000
+      internalID: -2106243359041808214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level_card_4_12
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 68
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 606f2eb7f9b714660800000000000000
+      internalID: 7368306390263330310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level_card_4_13
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 68
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 562bcb2e40a049270800000000000000
+      internalID: 8256235032977125989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level_card_4_14
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 68
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f47a862ae88d6870800000000000000
+      internalID: 8677742596263146737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level_card_4_15
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 68
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 384b29c93217959f0800000000000000
+      internalID: -479227487573592957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level_card_4_16
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 68
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4417ea22a82eb4090800000000000000
+      internalID: -8049090826079407804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level_card_4_17
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 68
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8b2eae3154603cd0800000000000000
+      internalID: -2580452286376563826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: level_card_4_18
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 68
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee5ee324a2cbda60800000000000000
+      internalID: 7699961998153244384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      level_card_4_0: -6401524434641259750
+      level_card_4_1: -8960391641916185557
+      level_card_4_10: 6413813056638188904
+      level_card_4_11: -2106243359041808214
+      level_card_4_12: 7368306390263330310
+      level_card_4_13: 8256235032977125989
+      level_card_4_14: 8677742596263146737
+      level_card_4_15: -479227487573592957
+      level_card_4_16: -8049090826079407804
+      level_card_4_17: -2580452286376563826
+      level_card_4_18: 7699961998153244384
+      level_card_4_2: 8280484284136588774
+      level_card_4_3: 2481191350325745740
+      level_card_4_4: -5480212246740847618
+      level_card_4_5: -3887718778746119496
+      level_card_4_6: 6422112427651925753
+      level_card_4_7: -7170542983575370656
+      level_card_4_8: 2264365186710669159
+      level_card_4_9: 7587444163494805950
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

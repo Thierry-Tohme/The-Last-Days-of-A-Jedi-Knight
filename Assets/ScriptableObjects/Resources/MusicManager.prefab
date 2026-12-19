@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5867073925330564839
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2367172929625569140}
+  - component: {fileID: 7591025953657491936}
+  m_Layer: 0
+  m_Name: MusicManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2367172929625569140
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5867073925330564839}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7591025953657491936
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5867073925330564839}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4f30d59224883c48ac1f6ae28e757df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MusicManager
+  tracks:
+  - scene: MainMenu
+    fileName: Music_MainMenu
+    clip: {fileID: 8300000, guid: aca87e4fd8e09634887168bb7f4a392f, type: 3}
+    volume: 0.398
+  - scene: Level1_HelpArrived
+    fileName: Music_Level1
+    clip: {fileID: 8300000, guid: b3962a194f70bb040bc83fc9081cb295, type: 3}
+    volume: 0.281
+  - scene: Level2_CounterAttack
+    fileName: Music_Level2
+    clip: {fileID: 8300000, guid: ad8baf928edc13b40980b651a9414d63, type: 3}
+    volume: 0.355
+  - scene: Level3_Order66
+    fileName: Music_Level3
+    clip: {fileID: 8300000, guid: 80031c6918dfe4241b8f4e89610aa48b, type: 3}
+    volume: 0.355
+  - scene: Level4_TheFallenOne
+    fileName: Music_VaderBoss
+    clip: {fileID: 8300000, guid: bb1a9b328fdbc8c4688eb6b211d8d9b8, type: 3}
+    volume: 0.316
+  - scene: Ending
+    fileName: Music_Ending
+    clip: {fileID: 8300000, guid: 67562e8aa9cefac4582d3311e7cfed3e, type: 3}
+    volume: 0.398
+  crossfadeTime: 1.5

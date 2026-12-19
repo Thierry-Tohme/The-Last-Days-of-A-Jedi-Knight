@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: DroidMk2Melee
+  m_Controller: {fileID: 9100000, guid: c626aaf8e6b44454eb7a62ca700b1e3f, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 9f3afa5e2db42eb4aa6061ad9484ee35, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 5bffdcde71fd60a468f6660e18e1e358, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 6dc0e9050a3484649b48e5a2b6aa0aa5, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 79ce4f23bd6cfdc48a4613deb98d80e1, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: cf2cc421310c1f741b00ebff3b1c92da, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 94b18309370eb3d409e4e3904a73560e, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 5c166ab2bfd38da43a7cd21994bfd413, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 5379e179a1202624f847c24418be5928, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 5502e19eb275b844f894896e3a2a89da, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 55d569d91f53d3549b7463aa34368944, type: 2}

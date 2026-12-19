@@ -1,0 +1,481 @@
+fileFormatVersion: 2
+guid: 1e7c3303d15f01a4daa07e923bea330c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5149323974440928904
+    second: l4_jedi_temple_mid_0
+  - first:
+      213: -1825861165901507807
+    second: l4_jedi_temple_mid_1
+  - first:
+      213: 326360300201540720
+    second: l4_jedi_temple_mid_2
+  - first:
+      213: 9031481464447980617
+    second: l4_jedi_temple_mid_3
+  - first:
+      213: -3165902670448362275
+    second: l4_jedi_temple_mid_4
+  - first:
+      213: -2559643888127150915
+    second: l4_jedi_temple_mid_5
+  - first:
+      213: -7041330344253341265
+    second: l4_jedi_temple_mid_6
+  - first:
+      213: 1353812825055525672
+    second: l4_jedi_temple_mid_7
+  - first:
+      213: 5885055417650057420
+    second: l4_jedi_temple_mid_8
+  - first:
+      213: 5655125404085854306
+    second: l4_jedi_temple_mid_9
+  - first:
+      213: 3311461069234102325
+    second: l4_jedi_temple_mid_10
+  - first:
+      213: 2578572855948566950
+    second: l4_jedi_temple_mid_11
+  - first:
+      213: -364007535328652514
+    second: l4_jedi_temple_mid_12
+  - first:
+      213: 5997196465203801026
+    second: l4_jedi_temple_mid_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: l4_jedi_temple_mid_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 0
+        width: 23
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88644f95fd2167740800000000000000
+      internalID: 5149323974440928904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: l4_jedi_temple_mid_1
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 0
+        width: 25
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 123924581fc39a6e0800000000000000
+      internalID: -1825861165901507807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: l4_jedi_temple_mid_2
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 0
+        width: 21
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c7d42c6f6778400800000000000000
+      internalID: 326360300201540720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: l4_jedi_temple_mid_3
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 0
+        width: 21
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94452f38a84465d70800000000000000
+      internalID: 9031481464447980617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: l4_jedi_temple_mid_4
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 0
+        width: 33
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddcf67e7b447014d0800000000000000
+      internalID: -3165902670448362275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: l4_jedi_temple_mid_5
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 0
+        width: 33
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db47ea002715a7cd0800000000000000
+      internalID: -2559643888127150915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: l4_jedi_temple_mid_6
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 0
+        width: 23
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa1c994cb5b284e90800000000000000
+      internalID: -7041330344253341265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: l4_jedi_temple_mid_7
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 0
+        width: 29
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b7dc17795b9c210800000000000000
+      internalID: 1353812825055525672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: l4_jedi_temple_mid_8
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 0
+        width: 33
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc01584d8baeba150800000000000000
+      internalID: 5885055417650057420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: l4_jedi_temple_mid_9
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 0
+        width: 31
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26023d6c79a0b7e40800000000000000
+      internalID: 5655125404085854306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: l4_jedi_temple_mid_10
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 0
+        width: 27
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 530eb3f2c4ca4fd20800000000000000
+      internalID: 3311461069234102325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: l4_jedi_temple_mid_11
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 0
+        width: 33
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a16742c95ee8c320800000000000000
+      internalID: 2578572855948566950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: l4_jedi_temple_mid_12
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 0
+        width: 31
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e139b214319c2faf0800000000000000
+      internalID: -364007535328652514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: l4_jedi_temple_mid_13
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 0
+        width: 27
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb63bc19625a3350800000000000000
+      internalID: 5997196465203801026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      l4_jedi_temple_mid_0: 5149323974440928904
+      l4_jedi_temple_mid_1: -1825861165901507807
+      l4_jedi_temple_mid_10: 3311461069234102325
+      l4_jedi_temple_mid_11: 2578572855948566950
+      l4_jedi_temple_mid_12: -364007535328652514
+      l4_jedi_temple_mid_13: 5997196465203801026
+      l4_jedi_temple_mid_2: 326360300201540720
+      l4_jedi_temple_mid_3: 9031481464447980617
+      l4_jedi_temple_mid_4: -3165902670448362275
+      l4_jedi_temple_mid_5: -2559643888127150915
+      l4_jedi_temple_mid_6: -7041330344253341265
+      l4_jedi_temple_mid_7: 1353812825055525672
+      l4_jedi_temple_mid_8: 5885055417650057420
+      l4_jedi_temple_mid_9: 5655125404085854306
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

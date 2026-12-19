@@ -1,0 +1,298 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65cd75991b59a8d4eadf82d6c54e04cf, type: 3}
+  m_Name: SoundLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::SoundLibrary
+  entries:
+  - name: Jump
+    id: 0
+    clips:
+    - {fileID: 8300000, guid: bc4431e9092917043aa7192bdee1faf4, type: 3}
+    volume: 0.8
+    minPitch: 0.94
+    maxPitch: 1.06
+  - name: DoubleJump
+    id: 1
+    clips:
+    - {fileID: 8300000, guid: 86e144a315b3e784b8b6c6758a776fa5, type: 3}
+    volume: 0.8
+    minPitch: 0.94
+    maxPitch: 1.06
+  - name: Land
+    id: 2
+    clips:
+    - {fileID: 8300000, guid: 1643538637c6a55488f82d4d8a9e5ef3, type: 3}
+    volume: 0.8
+    minPitch: 0.94
+    maxPitch: 1.06
+  - name: SaberSwing
+    id: 3
+    clips:
+    - {fileID: 8300000, guid: 6a1df9a373625094b9b7f84e158612c1, type: 3}
+    volume: 1
+    minPitch: 0.92
+    maxPitch: 1.1
+  - name: SaberHit
+    id: 4
+    clips:
+    - {fileID: 8300000, guid: ff40aaa7f15f4aa439ddc1d5f6a45b7d, type: 3}
+    - {fileID: 8300000, guid: ef5f988f52dea8a4093bf876abaaa53c, type: 3}
+    - {fileID: 8300000, guid: 20626f197732df145a94dca2533cce8a, type: 3}
+    volume: 0.5
+    minPitch: 0.94
+    maxPitch: 1.06
+  - name: SaberClash
+    id: 5
+    clips:
+    - {fileID: 8300000, guid: a17bfbff83d94b34cb5028d62ce5d745, type: 3}
+    - {fileID: 8300000, guid: 1b255f0ed34c2094e876f2ec722edae7, type: 3}
+    - {fileID: 8300000, guid: b94a3d0cc21245447b5df0e85fe8da01, type: 3}
+    volume: 0.5
+    minPitch: 0.95
+    maxPitch: 1.05
+  - name: BoltDeflect
+    id: 6
+    clips:
+    - {fileID: 8300000, guid: a8003834139dbbe4e9bf6e1d2046b5f1, type: 3}
+    volume: 0.8
+    minPitch: 0.94
+    maxPitch: 1.06
+  - name: BoltImpact
+    id: 7
+    clips:
+    - {fileID: 8300000, guid: fb7a044e3c8df3242a50bea20874f415, type: 3}
+    volume: 0.8
+    minPitch: 0.94
+    maxPitch: 1.06
+  - name: PlayerShoot
+    id: 8
+    clips:
+    - {fileID: 8300000, guid: 2232caa42ec99f24fa67a4ee2c10c595, type: 3}
+    volume: 0.8
+    minPitch: 0.94
+    maxPitch: 1.06
+  - name: PlayerHurt
+    id: 9
+    clips:
+    - {fileID: 8300000, guid: b7af9e94ddc445c45afe9fef74072700, type: 3}
+    - {fileID: 8300000, guid: e22aa5b49b8cce74daa06856537a5be7, type: 3}
+    - {fileID: 8300000, guid: 52edc24821830b249b7e5a9824fe839e, type: 3}
+    volume: 0.55
+    minPitch: 0.95
+    maxPitch: 1.05
+  - name: PlayerDeath
+    id: 10
+    clips:
+    - {fileID: 8300000, guid: 7ec5953fd4c93434080c8874b1263259, type: 3}
+    volume: 0.7
+    minPitch: 0.98
+    maxPitch: 1.02
+  - name: HealStart
+    id: 11
+    clips:
+    - {fileID: 8300000, guid: f2bbaf8794b0f7d44a4f8dad2777079b, type: 3}
+    volume: 0.8
+    minPitch: 0.94
+    maxPitch: 1.06
+  - name: PitFall
+    id: 12
+    clips:
+    - {fileID: 8300000, guid: d8c9416e81777fb4bb4c5c08851f34d4, type: 3}
+    volume: 0.8
+    minPitch: 0.94
+    maxPitch: 1.06
+  - name: PickupOrb
+    id: 13
+    clips:
+    - {fileID: 8300000, guid: 4d1c6c3acc983d244858aaaeb970328a, type: 3}
+    volume: 0.8
+    minPitch: 0.94
+    maxPitch: 1.06
+  - name: PickupChip
+    id: 14
+    clips:
+    - {fileID: 8300000, guid: c16872e6cbfb00f4fa4d62678f129543, type: 3}
+    volume: 0.8
+    minPitch: 0.94
+    maxPitch: 1.06
+  - name: PickupBoost
+    id: 15
+    clips:
+    - {fileID: 8300000, guid: 89d26fdedb7f5a44993ac15403abb4d7, type: 3}
+    volume: 0.8
+    minPitch: 0.94
+    maxPitch: 1.06
+  - name: Checkpoint
+    id: 16
+    clips:
+    - {fileID: 8300000, guid: 7e5db9c3ec1a2e0449a9e5fb66030907, type: 3}
+    volume: 0.8
+    minPitch: 0.94
+    maxPitch: 1.06
+  - name: EnemySwing
+    id: 17
+    clips:
+    - {fileID: 8300000, guid: 6a1df9a373625094b9b7f84e158612c1, type: 3}
+    volume: 0.8
+    minPitch: 1.05
+    maxPitch: 1.22
+  - name: EnemyShoot
+    id: 18
+    clips:
+    - {fileID: 8300000, guid: 4f699d3f35280e249b1e1af57651fb46, type: 3}
+    volume: 0.8
+    minPitch: 0.94
+    maxPitch: 1.06
+  - name: EnemyHurt
+    id: 19
+    clips:
+    - {fileID: 8300000, guid: 904d24186c4e1ac4b884a61d4c09bdea, type: 3}
+    - {fileID: 8300000, guid: c7f4206de536bee48b713ca5903a9083, type: 3}
+    - {fileID: 8300000, guid: 7b8522a3819d8e344a3ab4e7de135104, type: 3}
+    volume: 0.4
+    minPitch: 0.93
+    maxPitch: 1.07
+  - name: DroidDeath
+    id: 20
+    clips:
+    - {fileID: 8300000, guid: 6d91452e9af431347b50df6f64c3e4b4, type: 3}
+    - {fileID: 8300000, guid: 34815064e8f6f7644ac5b18d8b26e8aa, type: 3}
+    volume: 0.5
+    minPitch: 0.95
+    maxPitch: 1.05
+  - name: CloneDeath
+    id: 21
+    clips:
+    - {fileID: 8300000, guid: 329835e0350a2654c8ee28da731d3127, type: 3}
+    - {fileID: 8300000, guid: 29efb6490277dcd4a8cbd1c760469f31, type: 3}
+    volume: 0.5
+    minPitch: 0.95
+    maxPitch: 1.05
+  - name: BossSwing
+    id: 22
+    clips:
+    - {fileID: 8300000, guid: 6a1df9a373625094b9b7f84e158612c1, type: 3}
+    volume: 1
+    minPitch: 0.76
+    maxPitch: 0.86
+  - name: BossForcePush
+    id: 23
+    clips:
+    - {fileID: 8300000, guid: c7d9d812388d15a4e9bdf153a41aba19, type: 3}
+    volume: 0.8
+    minPitch: 0.94
+    maxPitch: 1.06
+  - name: BossSaberThrow
+    id: 24
+    clips:
+    - {fileID: 8300000, guid: a9772ad31bf408f4795e38a39e2c22dd, type: 3}
+    volume: 0.45
+    minPitch: 0.9
+    maxPitch: 1.12
+  - name: ForceChoke
+    id: 25
+    clips:
+    - {fileID: 8300000, guid: 3294e635a3a487f4c8aa0d361767859a, type: 3}
+    volume: 0.8
+    minPitch: 0.94
+    maxPitch: 1.06
+  - name: DoorOpen
+    id: 26
+    clips:
+    - {fileID: 8300000, guid: 13c05e857bd4db5498f17bbd66d00a51, type: 3}
+    volume: 0.8
+    minPitch: 0.94
+    maxPitch: 1.06
+  - name: DoorLocked
+    id: 27
+    clips:
+    - {fileID: 8300000, guid: 0c8f8d141dc67be43820251bc085734a, type: 3}
+    volume: 0.8
+    minPitch: 0.94
+    maxPitch: 1.06
+  - name: LevelComplete
+    id: 28
+    clips:
+    - {fileID: 8300000, guid: 064c307dd4e79d34594c8c8f96fe3870, type: 3}
+    volume: 0.8
+    minPitch: 0.94
+    maxPitch: 1.06
+  - name: UIButtonClick
+    id: 29
+    clips:
+    - {fileID: 8300000, guid: 960c17309e01e0d4d9cef51d419774a8, type: 3}
+    volume: 0.8
+    minPitch: 0.94
+    maxPitch: 1.06
+  - name: DialogueBlip
+    id: 30
+    clips:
+    - {fileID: 8300000, guid: 4e14ac45071577242a8d7cab55e8f03b, type: 3}
+    volume: 0.8
+    minPitch: 0.94
+    maxPitch: 1.06
+  - name: LowHealthHeartbeat
+    id: 31
+    clips:
+    - {fileID: 8300000, guid: 97150a81a0457e34097f7658bdff6acf, type: 3}
+    volume: 0.8
+    minPitch: 0.94
+    maxPitch: 1.06
+  - name: ShipEngine
+    id: 32
+    clips:
+    - {fileID: 8300000, guid: 5c756af642c6f8345b562128db89380d, type: 3}
+    volume: 1
+    minPitch: 1
+    maxPitch: 1
+  - name: AzurEntrance
+    id: 33
+    clips:
+    - {fileID: 8300000, guid: 7775a57a88ee3f540a32c63f5d0b1506, type: 3}
+    volume: 0.8
+    minPitch: 0.94
+    maxPitch: 1.06
+  - name: VaderEntrance
+    id: 34
+    clips:
+    - {fileID: 8300000, guid: 9b849f686ecd6e74d9d1eb7cdfe8f23b, type: 3}
+    volume: 0.8
+    minPitch: 0.94
+    maxPitch: 1.06
+  - name: ShipTakeoff
+    id: 35
+    clips:
+    - {fileID: 8300000, guid: 1fcfdd6436e11e442874a362c4d397f4, type: 3}
+    volume: 1
+    minPitch: 1
+    maxPitch: 1
+  - name: LandConfirm
+    id: 36
+    clips:
+    - {fileID: 8300000, guid: 5f2c233b0b3a29546bdb7a952799e9d2, type: 3}
+    volume: 0.8
+    minPitch: 0.94
+    maxPitch: 1.06
+  - name: VaderEntranceChoir
+    id: 37
+    clips:
+    - {fileID: 8300000, guid: 9ee825cf019a3f34780fd93dc061da82, type: 3}
+    volume: 0.85
+    minPitch: 1
+    maxPitch: 1
+  - name: AreaCleared
+    id: 38
+    clips:
+    - {fileID: 8300000, guid: f77c3675ea282a049a4b970589c5889f, type: 3}
+    volume: 0.5
+    minPitch: 1
+    maxPitch: 1

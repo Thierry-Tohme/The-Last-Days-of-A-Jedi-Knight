@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: DroidMk1Ranged
+  m_Controller: {fileID: 9100000, guid: c626aaf8e6b44454eb7a62ca700b1e3f, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 9f3afa5e2db42eb4aa6061ad9484ee35, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: f25a69b042437bb4d9f5e435202fe438, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 6dc0e9050a3484649b48e5a2b6aa0aa5, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 1878465491941cc41b48b42da16448e8, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: cf2cc421310c1f741b00ebff3b1c92da, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 52fc413ee9905b048ae80e75ebd846b3, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 5c166ab2bfd38da43a7cd21994bfd413, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 963a38465cabf404f9a5fba053acbfec, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 5502e19eb275b844f894896e3a2a89da, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 22a5256d00f174748b3aa80febfc43cb, type: 2}

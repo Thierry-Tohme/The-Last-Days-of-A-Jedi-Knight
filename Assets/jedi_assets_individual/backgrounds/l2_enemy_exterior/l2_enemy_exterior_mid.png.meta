@@ -1,0 +1,429 @@
+fileFormatVersion: 2
+guid: 29c6516ba0572854aad8b0854fa75ecb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1169656045356111292
+    second: l2_enemy_exterior_mid_0
+  - first:
+      213: 8407490671649098167
+    second: l2_enemy_exterior_mid_1
+  - first:
+      213: -6989831428852818353
+    second: l2_enemy_exterior_mid_2
+  - first:
+      213: -2707791002701572445
+    second: l2_enemy_exterior_mid_3
+  - first:
+      213: 89020513024366206
+    second: l2_enemy_exterior_mid_4
+  - first:
+      213: 7477130508134430173
+    second: l2_enemy_exterior_mid_5
+  - first:
+      213: 2687091527044448479
+    second: l2_enemy_exterior_mid_6
+  - first:
+      213: -6027448586591794157
+    second: l2_enemy_exterior_mid_7
+  - first:
+      213: 7351188730150747411
+    second: l2_enemy_exterior_mid_8
+  - first:
+      213: 9112985680735531022
+    second: l2_enemy_exterior_mid_9
+  - first:
+      213: -9207288953173747105
+    second: l2_enemy_exterior_mid_10
+  - first:
+      213: -7976121954126334439
+    second: l2_enemy_exterior_mid_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: l2_enemy_exterior_mid_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 40
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a292b160c84cfe0800000000000000
+      internalID: -1169656045356111292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: l2_enemy_exterior_mid_1
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 0
+        width: 38
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b90e0898386da470800000000000000
+      internalID: 8407490671649098167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: l2_enemy_exterior_mid_2
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 0
+        width: 69
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4edd5369512ffe90800000000000000
+      internalID: -6989831428852818353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: l2_enemy_exterior_mid_3
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 0
+        width: 49
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a659f5fd6efb6ad0800000000000000
+      internalID: -2707791002701572445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: l2_enemy_exterior_mid_4
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 0
+        width: 67
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e765a885fa34c3100800000000000000
+      internalID: 89020513024366206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: l2_enemy_exterior_mid_5
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 0
+        width: 70
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd5b694e49a14c760800000000000000
+      internalID: 7477130508134430173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: l2_enemy_exterior_mid_6
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 0
+        width: 55
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd0427cc1877a4520800000000000000
+      internalID: 2687091527044448479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: l2_enemy_exterior_mid_7
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 0
+        width: 34
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31c044ef1733a5ca0800000000000000
+      internalID: -6027448586591794157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: l2_enemy_exterior_mid_8
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 0
+        width: 37
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d7d79a33ba40660800000000000000
+      internalID: 7351188730150747411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: l2_enemy_exterior_mid_9
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 0
+        width: 36
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e007677a134d77e70800000000000000
+      internalID: 9112985680735531022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: l2_enemy_exterior_mid_10
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 0
+        width: 41
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a53b9ba73293080800000000000000
+      internalID: -9207288953173747105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: l2_enemy_exterior_mid_11
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 0
+        width: 71
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916fa1f875f1f4190800000000000000
+      internalID: -7976121954126334439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      l2_enemy_exterior_mid_0: -1169656045356111292
+      l2_enemy_exterior_mid_1: 8407490671649098167
+      l2_enemy_exterior_mid_10: -9207288953173747105
+      l2_enemy_exterior_mid_11: -7976121954126334439
+      l2_enemy_exterior_mid_2: -6989831428852818353
+      l2_enemy_exterior_mid_3: -2707791002701572445
+      l2_enemy_exterior_mid_4: 89020513024366206
+      l2_enemy_exterior_mid_5: 7477130508134430173
+      l2_enemy_exterior_mid_6: 2687091527044448479
+      l2_enemy_exterior_mid_7: -6027448586591794157
+      l2_enemy_exterior_mid_8: 7351188730150747411
+      l2_enemy_exterior_mid_9: 9112985680735531022
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
